@@ -83,8 +83,7 @@ public class LoginForm extends JFrame {
                 JOptionPane.showMessageDialog(this, "Login successful!");
 
                 dispose();
-
-                // Dashboard will be added next.
+                new Dashboard().setVisible(true);
 
             } else {
 
